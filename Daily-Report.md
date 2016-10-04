@@ -1,5 +1,7 @@
 +10/4/2016
-| Projects/Task       |    Work done      | Tomorrow  |
+| Task       | Work done          | Tomorrow  |
 | ------------- |:-------------:| -----:|
-| 1.  Getting started with Git Hub  | Create sample project | |
+| GitHub     | Getting started with git | done |
+| Dinner      | Create Project page     |  done |
+
 
